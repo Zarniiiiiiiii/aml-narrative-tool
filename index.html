@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AML Alert Narrative Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>AML Alert Narrative Generator</h1>
+
+    <div id="step1">
+      <input type="text" id="entity" placeholder="Entity Name">
+      <select id="alertType">
+        <option value="">Select Alert Type</option>
+        <option value="Round Amounts">Round Amounts</option>
+        <option value="Transfers TO High-Risk Jurisdictions">Transfers TO High-Risk Jurisdictions</option>
+        <option value="Transfers FROM High-Risk Jurisdictions">Transfers FROM High-Risk Jurisdictions</option>
+        <option value="Many-to-One / One-to-Many">Many-to-One / One-to-Many</option>
+        <option value="Behaviour exception">Behaviour exception</option>
+        <option value="Excessive Incoming Cash">Excessive Incoming Cash</option>
+        <option value="Excessive Outgoing Cash">Excessive Outgoing Cash</option>
+      </select>
+      <button id="next1">Next</button>
+    </div>
+
+    <div id="step2" style="display:none;">
+      <textarea id="ecsOutput" placeholder="Paste ECS output here"></textarea>
+      <button id="generate">Generate Narrative</button>
+    </div>
+
+    <div id="step3" style="display:none;">
+      <h2>Generated Narrative</h2>
+      <textarea id="narrativeOutput" readonly></textarea>
+
+      <h2>Screening Names List</h2>
+      <textarea id="namesListOutput" readonly></textarea>
+
+      <button id="reset">Start New Alert</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <footer>
+  <p>Made with ❤️ by Zarnescu George</p>
+</footer>
+</body>
+</html>
